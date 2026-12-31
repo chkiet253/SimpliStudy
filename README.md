@@ -1,2 +1,0 @@
-# StudyCraft
-Personal Learning Workspace
